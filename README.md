@@ -1,4 +1,4 @@
-# A2A Memory Layer: Advanced Agent-to-Agent Communication System
+# A2A Memory System: Advanced Agent-to-Agent Communication System
 
 > **Production-Ready Implementation of Google's Context Engineering: Sessions & Memory Framework**
 > *Real-world multi-agent collaboration with shared memory architecture and Ollama phi4-mini LLM integration*
@@ -11,11 +11,11 @@
 
 ## 🚀 Overview
 
-The **A2A Memory Layer** is an advanced Agent-to-Agent communication system that implements Google's groundbreaking "Context Engineering: Sessions & Memory" whitepaper principles in production. This system enables intelligent agents to collaborate seamlessly through shared memory architecture, real-time session management, and context-aware processing using Ollama's phi4-mini model with 128k token context window.
+The **A2A Memory System** is an advanced Agent-to-Agent communication system that implements Google's groundbreaking "Context Engineering: Sessions & Memory" whitepaper principles in production. This system enables intelligent agents to collaborate seamlessly through shared memory architecture, real-time session management, and context-aware processing using Ollama's phi4-mini model with 128k token context window.
 
 ### Key Innovation: Beyond Simple Chat
 
-Unlike traditional chatbot systems, A2A Memory Layer creates a **persistent, shared cognitive space** where multiple AI agents can:
+Unlike traditional chatbot systems, A2A Memory System creates a **persistent, shared cognitive space** where multiple AI agents can:
 
 - **Share memories across sessions** - Knowledge persists beyond individual conversations
 - **Collaborate on complex tasks** - Agents coordinate and distribute work based on specialization
@@ -34,7 +34,6 @@ Based on Google's Context Engineering framework, our implementation follows thes
 graph TB
     subgraph "Frontend Layer"
         UI[Next.js Interface]
-        RS[Resizable Panels]
         RL[Real-time Logs]
     end
 
